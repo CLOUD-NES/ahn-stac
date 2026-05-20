@@ -2,6 +2,7 @@
 # requires-python = ">=3.13"
 # dependencies = [
 #     "geopandas",
+#     "pyproj",
 #     "pyyaml",
 #     "rustac",
 #     "shapely",
@@ -12,6 +13,7 @@ import json
 import pathlib
 
 import geopandas as gpd
+import pyproj
 import shapely
 import yaml
 
@@ -20,7 +22,7 @@ from rustac.geoparquet import geoparquet_writer
 
 CONFIG_PATH = pathlib.Path(__file__).parent / "generate-ahn-geoparquet.yaml"
 
-CRS = "EPSG:28992"
+CRS = pyproj.CRS.from_epsg(28992)
 STAC_VERSION = "1.1.0"
 STAC_EXTENSIONS = ["https://stac-extensions.github.io/projection/v1.0.0/schema.json"]
 
@@ -164,7 +166,7 @@ def create_item_dict(
             "start_datetime": start_datetime,
             "end_datetime": end_datetime,
             "proj:bbox": bbox_proj,
-            "proj:epsg": CRS,
+            "proj:epsg": CRS.to_epsg(),
         }
     }
 
