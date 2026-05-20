@@ -43,8 +43,6 @@ async def main() -> None:
 
         start_datetime = collection_info["start_datetime"]
         end_datetime = collection_info["end_datetime"]
-        collection_title = collection_info["title"]
-        collection_description = collection_info["description"]
 
         assets = load_asset_urls(resource_dir, resource_files)
         item_table = generate_item_table(assets, assets_info)
@@ -67,8 +65,9 @@ async def main() -> None:
             collection_bbox,
             start_datetime,
             end_datetime,
-            collection_title,
-            collection_description,
+            collection_info["title"],
+            collection_info["description"],
+            collection_info["license"]
         )
         collections.append(collection)
 
@@ -177,6 +176,7 @@ def create_collection_dict(
         end_datetime: str,
         title: str,
         description: str,
+        license: str,
 ):
     """Generate STAC-compliant Collection dictionary."""
     return {
@@ -185,7 +185,7 @@ def create_collection_dict(
         "id": id,
         "title": title,
         "description": description,
-        "license": "other",
+        "license": license,
         "extent": {
             "spatial": {
                 "bbox": [bbox]
