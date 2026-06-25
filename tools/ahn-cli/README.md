@@ -29,8 +29,8 @@ Search the AHN STAC catalog for items within a bounding box and download their a
 | `--bbox MINX MINY MAXX MAXY` | Bounding box in WGS84 (lon/lat) to spatially filter items. **Required.** |
 | `--ahn-version INTEGER` | AHN version to use (2–6). Mutually exclusive with `--stac-href`. |
 | `--asset-key TEXT` | Asset key to download. Repeat to select multiple keys. If omitted, all assets are downloaded. |
-| `--destination TEXT` | Destination path or URI for downloaded files (default: `./`). |
-| `--output TEXT` | File path where to write the STAC item collection with updated asset links. |
+| `--destination TEXT` | Destination path or S3 URL for downloaded files (default: `./`). |
+| `--output TEXT` | File path or S3 URL where to write the STAC item collection with updated asset links (can be .json or .parquet). |
 | `--stac-href TEXT` | Path or URL to a custom STAC catalog (geoparquet). Mutually exclusive with `--ahn-version`. |
 | `--dry-run` | Query the catalog without downloading any files. |
 
@@ -85,6 +85,16 @@ ahn download \
   --bbox 5.085297 52.050390 5.197220 52.117516 \
   --destination ./output \
   --output items.json
+```
+
+Retrieve assets to a S3 store, where we also save the STAC item collection as a geoparquet file (the environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and AWS_ENDPOINT_URL should be defined):
+
+```shell
+ahn download \
+  --ahn-version 4 \
+  --bbox 5.085297 52.050390 5.197220 52.117516 \
+  --destination s3://mybucket/path/to/dir \
+  --output s3://mybucket/path/to/dir/items.parquet
 ```
 
 Use a custom STAC catalog (local file or remote URL):
