@@ -7,10 +7,8 @@ A command-line tool to search and download [AHN](https://www.ahn.nl) (Actueel Ho
 Requires Python >= 3.11. Install with pip:
 
 ```shell
-pip install .
+pip install "git+https://github.com/CLOUD-NES/ahn-stac.git/#egg=ahn-cli&subdirectory=tools/ahn-cli"
 ```
-
-This installs the `ahn` command.
 
 ## Usage
 
@@ -107,9 +105,11 @@ ahn download \
 
 ## Development
 
-Install with development dependencies:
+Install with development dependencies after cloning the GitHub repository:
 
 ```shell
+git clone git@github.com:CLOUD-NES/ahn-stac.git
+cd ahn-stac/tools/ahn-cli
 pip install -e .[dev]
 ```
 
