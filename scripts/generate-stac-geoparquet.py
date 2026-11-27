@@ -16,11 +16,9 @@ import geopandas as gpd
 import pyproj
 import shapely
 import yaml
-
 from rustac.geoparquet import geoparquet_writer
 
-
-CONFIG_PATH = pathlib.Path(__file__).parent / "generate-ahn-geoparquet.yaml"
+CONFIG_PATH = pathlib.Path(__file__).parent / "generate-stac-geoparquet.yaml"
 
 CRS = pyproj.CRS.from_epsg(28992)
 STAC_VERSION = "1.1.0"
@@ -122,7 +120,8 @@ def generate_item_table(
                 "roles": ["data"],
             }
         return assets
-    items["assets"] = items[[key for key in assets_info.keys()]].apply(create_asset_dict, axis=1)
+
+    items["assets"] = items[[key for key in assets_info.keys() if key in items.columns]].apply(create_asset_dict, axis=1)
     items = items[["assets", "geometry"]]
 
     # define item identifiers

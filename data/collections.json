@@ -173,5 +173,215 @@
         "type": "application/vnd.apache.parquet"
       }
     }
+  },
+  {
+    "type": "Collection",
+    "stac_version": "1.1.0",
+    "id": "BM2021",
+    "title": "Beeldmateriaal 2021",
+    "description": "High-resolution (7.5 cm) aerial images of the Netherlands, distributed as 1x1 km GeoTIFF tiles.",
+    "license": "CC-BY-4.0",
+    "extent": {
+      "spatial": {
+        "bbox": [
+          [
+            3.333309293234523,
+            50.725570286928765,
+            7.361399152257789,
+            53.570263657559295
+          ]
+        ]
+      },
+      "temporal": {
+        "interval": [
+          [
+            "2021-01-01T00:00:00Z",
+            "2021-12-31T23:59:59Z"
+          ]
+        ]
+      }
+    },
+    "links": [],
+    "assets": {
+      "data": {
+        "href": "./BM2021.parquet",
+        "type": "application/vnd.apache.parquet"
+      }
+    }
+  },
+  {
+    "type": "Collection",
+    "stac_version": "1.1.0",
+    "id": "BM2022",
+    "title": "Beeldmateriaal 2022",
+    "description": "High-resolution (7.5 cm) aerial images of the Netherlands, distributed as 1x1 km GeoTIFF tiles.",
+    "license": "CC-BY-4.0",
+    "extent": {
+      "spatial": {
+        "bbox": [
+          [
+            3.333309293234523,
+            50.725570286928765,
+            7.361399152257789,
+            53.570263657559295
+          ]
+        ]
+      },
+      "temporal": {
+        "interval": [
+          [
+            "2022-01-01T00:00:00Z",
+            "2022-12-31T23:59:59Z"
+          ]
+        ]
+      }
+    },
+    "links": [],
+    "assets": {
+      "data": {
+        "href": "./BM2022.parquet",
+        "type": "application/vnd.apache.parquet"
+      }
+    }
+  },
+  {
+    "type": "Collection",
+    "stac_version": "1.1.0",
+    "id": "BM2023",
+    "title": "Beeldmateriaal 2023",
+    "description": "High-resolution (7.5 cm) aerial images of the Netherlands, distributed as 1x1 km GeoTIFF tiles.",
+    "license": "CC-BY-4.0",
+    "extent": {
+      "spatial": {
+        "bbox": [
+          [
+            3.333309293234523,
+            50.725570286928765,
+            7.361399152257789,
+            53.570263657559295
+          ]
+        ]
+      },
+      "temporal": {
+        "interval": [
+          [
+            "2023-01-01T00:00:00Z",
+            "2023-12-31T23:59:59Z"
+          ]
+        ]
+      }
+    },
+    "links": [],
+    "assets": {
+      "data": {
+        "href": "./BM2023.parquet",
+        "type": "application/vnd.apache.parquet"
+      }
+    }
+  },
+  {
+    "type": "Collection",
+    "stac_version": "1.1.0",
+    "id": "BM2024",
+    "title": "Beeldmateriaal 2024",
+    "description": "High-resolution (7.5 cm) aerial images of the Netherlands, distributed as 1x1 km GeoTIFF tiles.",
+    "license": "CC-BY-4.0",
+    "extent": {
+      "spatial": {
+        "bbox": [
+          [
+            3.3189552789860293,
+            50.725570286928765,
+            7.361399152257789,
+            53.570263657559295
+          ]
+        ]
+      },
+      "temporal": {
+        "interval": [
+          [
+            "2024-01-01T00:00:00Z",
+            "2024-12-31T23:59:59Z"
+          ]
+        ]
+      }
+    },
+    "links": [],
+    "assets": {
+      "data": {
+        "href": "./BM2024.parquet",
+        "type": "application/vnd.apache.parquet"
+      }
+    }
+  },
+  {
+    "type": "Collection",
+    "stac_version": "1.1.0",
+    "id": "BM2025",
+    "title": "Beeldmateriaal 2025",
+    "description": "High-resolution (7.5 cm) aerial images of the Netherlands, distributed as 1x1 km GeoTIFF tiles, including both RGB and Color Infrared (CIR) images.",
+    "license": "CC-BY-4.0",
+    "extent": {
+      "spatial": {
+        "bbox": [
+          [
+            3.333309293234523,
+            50.725570286928765,
+            7.361399152257789,
+            53.570263657559295
+          ]
+        ]
+      },
+      "temporal": {
+        "interval": [
+          [
+            "2025-01-01T00:00:00Z",
+            "2025-12-31T23:59:59Z"
+          ]
+        ]
+      }
+    },
+    "links": [],
+    "assets": {
+      "data": {
+        "href": "./BM2025.parquet",
+        "type": "application/vnd.apache.parquet"
+      }
+    }
+  },
+  {
+    "type": "Collection",
+    "stac_version": "1.1.0",
+    "id": "BM2026",
+    "title": "Beeldmateriaal 2026",
+    "description": "High-resolution (7.5 cm) aerial images of the Netherlands, distributed as 1x1 km GeoTIFF tiles, including both RGB and Color Infrared (CIR) images.",
+    "license": "CC-BY-4.0",
+    "extent": {
+      "spatial": {
+        "bbox": [
+          [
+            3.333309293234523,
+            50.725570286928765,
+            7.361399152257789,
+            53.570263657559295
+          ]
+        ]
+      },
+      "temporal": {
+        "interval": [
+          [
+            "2026-01-01T00:00:00Z",
+            "2026-12-31T23:59:59Z"
+          ]
+        ]
+      }
+    },
+    "links": [],
+    "assets": {
+      "data": {
+        "href": "./BM2026.parquet",
+        "type": "application/vnd.apache.parquet"
+      }
+    }
   }
 ]

@@ -1,19 +1,39 @@
-# STAC Catalog for AHN
+# STAC Catalog for AHN and Beeldmateriaal (aerial images)
 
-This repository contains material to build a SpatioTemporal Asset Catalog (STAC) for AHN datasets.
+This repository contains material to build a SpatioTemporal Asset Catalog (STAC) for the AHN dataset and high-resolution aerial images of the Netherlands (*Beeldmateriaal*).
 
 > [!WARNING]
 > This material is under active development and could drastically change at any time.
 
 ## Static collections
 
-The [`data`](./data) folder contains static STAC collections structured as [stac-geoparquet](https://stac-geoparquet.org/). You can visualize the collections at the following links: [AHN2][stac-map-ahn2], [AHN3][stac-map-ahn3], [AHN4][stac-map-ahn4], [AHN5][stac-map-ahn5], [AHN6][stac-map-ahn6]
+The [`data`](./data) folder contains static STAC collections structured as [stac-geoparquet](https://stac-geoparquet.org/). You can visualize the collections at the following links:
+- AHN (version):
+  - [AHN2][stac-map-ahn2]
+  - [AHN3][stac-map-ahn3]
+  - [AHN4][stac-map-ahn4]
+  - [AHN5][stac-map-ahn5]
+  - [AHN6][stac-map-ahn6]
+- Aerial images (year):
+  - [2021][stac-map-bm2021]
+  - [2022][stac-map-bm2022]
+  - [2023][stac-map-bm2023]
+  - [2024][stac-map-bm2024]
+  - [2025][stac-map-bm2025]
+  - [2026][stac-map-bm2026]
+
 
 [stac-map-ahn2]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/AHN2.parquet
 [stac-map-ahn3]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/AHN3.parquet
 [stac-map-ahn4]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/AHN4.parquet
 [stac-map-ahn5]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/AHN5.parquet
 [stac-map-ahn6]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/AHN6.parquet
+[stac-map-bm2021]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/BM2021.parquet
+[stac-map-bm2022]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/BM2022.parquet
+[stac-map-bm2023]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/BM2023.parquet
+[stac-map-bm2024]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/BM2024.parquet
+[stac-map-bm2025]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/BM2025.parquet
+[stac-map-bm2026]: https://developmentseed.org/stac-map/?href=https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/BM2026.parquet
 
 ### Search the collections
 
@@ -23,14 +43,14 @@ The STAC collection files can be searched using [`rustac`](https://stac-utils.gi
 python -m pip install rustac
 ```
 
-Using `rustac` you can run queries like the following (change the name of the parquet file in the URL to search the corresponding AHN[2-6] collection):
+Using `rustac` you can run queries like the following (change the name of the parquet file in the URL to search the corresponding AHN/BM collection):
 
 ```shell
 # find all items intersecting the given bbox
 rustac search --bbox 5.085297,52.050390,5.197220,52.117516 https://raw.githubusercontent.com/cloud-nes/ahn-stac/main/data/AHN2.parquet > results.json
 ```
 
-Check `rustac search --help` to see other options. The `results.json` file contains the resulting items (you can visualize the file e.g. on [stac-map](https://developmentseed.org/stac-map/)). 
+Check `rustac search --help` to see other options. The `results.json` file contains the resulting items (you can visualize the file e.g. on [stac-map](https://developmentseed.org/stac-map/)).
 
 ### Download assets
 

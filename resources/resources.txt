@@ -24,3 +24,11 @@ https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/AHN6_KM_D
 https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/AHN6_KM_DSM5.json
 https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/AHN6_KM_PC.json
 https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/AHN6_KM_PC_COPC.json
+https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/BM_HRL2021O_TIF.json
+https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/BM_HRL2022O_TIF.json
+https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/BM_HRL2023O_TIF.json
+https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/BM_HRL2024O_TIF.json
+https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/BM_HRL2025O_RGB_TIF.json
+https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/BM_HRL2025O_CIR_TIF.json
+https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/BM_HRL2026O_RGB_TIF.json
+https://basisdata.nl/hwh-portal/20230609_tmp/links/nationaal/Nederland/BM_HRL2026O_CIR_TIF.json
