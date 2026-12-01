@@ -1,6 +1,5 @@
 services:
-  stac-fastapi-geoparquet:
-    container_name: stac-fastapi-geoparquet
+  stac-api:
     build: .
     environment:
       - STAC_FASTAPI_COLLECTIONS_HREF=/app/data/collections.json
