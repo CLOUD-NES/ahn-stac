@@ -29,7 +29,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./AHN2.parquet",
+        "href": "AHN2.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -64,7 +64,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./AHN3.parquet",
+        "href": "AHN3.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -99,7 +99,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./AHN4.parquet",
+        "href": "AHN4.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -134,7 +134,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./AHN5.parquet",
+        "href": "AHN5.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -169,7 +169,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./AHN6.parquet",
+        "href": "AHN6.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -204,7 +204,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./BM2021.parquet",
+        "href": "BM2021.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -239,7 +239,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./BM2022.parquet",
+        "href": "BM2022.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -274,7 +274,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./BM2023.parquet",
+        "href": "BM2023.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -309,7 +309,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./BM2024.parquet",
+        "href": "BM2024.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -344,7 +344,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./BM2025.parquet",
+        "href": "BM2025.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
@@ -379,7 +379,7 @@
     "links": [],
     "assets": {
       "data": {
-        "href": "./BM2026.parquet",
+        "href": "BM2026.parquet",
         "type": "application/vnd.apache.parquet"
       }
     }
