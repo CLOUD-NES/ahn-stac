@@ -1,0 +1,7 @@
+folium>=0.12
+geopandas
+jupyterlab
+mapclassify
+matplotlib
+pyarrow
+rustac[arrow]
