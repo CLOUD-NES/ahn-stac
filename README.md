@@ -1,19 +1,21 @@
-# STAC Catalog for AHN and Beeldmateriaal (aerial images)
+# STAC Catalogs for AHN and *Beeldmateriaal* (aerial images)
 
-This repository contains material to build a SpatioTemporal Asset Catalog (STAC) for the AHN dataset and high-resolution aerial images of the Netherlands (*Beeldmateriaal*).
+This repository contains SpatioTemporal Asset Catalog (STAC) collections for the AHN dataset and high-resolution aerial images of the Netherlands (*Beeldmateriaal*), built according the [stac-geoparquet](https://stac-geoparquet.org/) specification.
 
-> [!WARNING]
-> This material is under active development and could drastically change at any time.
+> [!NOTE]
+> This is not an official release of the AHN and *Beeldmateriaal* datasets. The material in this repository is offered on a best-effort basis only, without any guarantee of completeness, correctness, or maintenance.
 
 ## Static collections
 
-The [`data`](./data) folder contains static STAC collections structured as [stac-geoparquet](https://stac-geoparquet.org/). You can visualize the collections at the following links:
+The [`data`](./data) folder contains the static STAC collections. You can explore the collections with the [stac-map](https://github.com/developmentseed/stac-map) viewer at the following links:
+
 - AHN (version):
   - [AHN2][stac-map-ahn2]
   - [AHN3][stac-map-ahn3]
   - [AHN4][stac-map-ahn4]
   - [AHN5][stac-map-ahn5]
   - [AHN6][stac-map-ahn6]
+
 - Aerial images (year):
   - [2021][stac-map-bm2021]
   - [2022][stac-map-bm2022]
@@ -75,6 +77,20 @@ rustac search --bbox 5.085297,52.050390,5.197220,52.117516 https://raw.githubuse
 ```
 
 ## Development
+
+### Building the STAC collections
+
+Use the [Makefile](./Makefile) to download the GeoJSON files with the URLs of all the required data products from basisdata.nl, and build the stac-geoparquet files:
+
+```shell
+make
+# ...
+ls data/*.parquet
+# data/AHN2.parquet    data/AHN4.parquet    data/AHN6.parquet    data/BM2022.parquet  data/BM2024.parquet  data/BM2026.parquet
+# data/AHN3.parquet    data/AHN5.parquet    data/BM2021.parquet  data/BM2023.parquet  data/BM2025.parquet
+```
+
+Consecutive calls to `make` download the GeoJSON files and rebuild the STAC collections only after updates on the remote files. `make` also extract collection metadata to the `data/collections.json` files, which can be used to serve the collections as a STAC API (see [below](#stac-api)).
 
 ### STAC API
 
