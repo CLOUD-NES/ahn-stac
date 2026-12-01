@@ -1,5 +1,3 @@
-output_dir: "../data"
-
 collections:
   AHN2:
     title: Actueel Hoogtebestand Nederland 2
@@ -90,51 +88,3 @@ assets:
   CIR:
     title: Color Infrared (CIR) image
     type: image/tiff; application=geotiff
-
-resources:
-  dir: ../resources
-  files:
-    AHN2:
-      DSM05: AHN2_KM_DSM05.json.zip
-      DSM5: AHN2_KM_DSM5.json.zip
-      DTM05: AHN2_KM_DTM05.json.zip
-      DTM5: AHN2_KM_DTM5.json.zip
-      PC: AHN2_KM_PC.json.zip
-    AHN3:
-      DSM05: AHN3_KM_DSM05.json.zip
-      DSM5: AHN3_KM_DSM5.json.zip
-      DTM05: AHN3_KM_DTM05.json.zip
-      DTM5: AHN3_KM_DTM5.json.zip
-      PC: AHN3_KM_PC.json.zip
-    AHN4:
-      DSM05: AHN4_KM_DSM05.json.zip
-      DSM5: AHN4_KM_DSM5.json.zip
-      DTM05: AHN4_KM_DTM05.json.zip
-      DTM5: AHN4_KM_DTM5.json.zip
-      PC: AHN4_KM_PC.json.zip
-    AHN5:
-      DSM05: AHN5_KM_DSM05.json.zip
-      DSM5: AHN5_KM_DSM5.json.zip
-      DTM05: AHN5_KM_DTM05.json.zip
-      DTM5: AHN5_KM_DTM5.json.zip
-      PC: AHN5_KM_PC.json.zip
-    AHN6:
-      DSM05: AHN6_KM_DSM05.json.zip
-      DSM5: AHN6_KM_DSM5.json.zip
-      DTM05: AHN6_KM_DTM05.json.zip
-      DTM5: AHN6_KM_DTM5.json.zip
-      PC: AHN6_KM_PC_COPC.json.zip
-    BM2021:
-      RGB: BM_HRL2021O_TIF.json.zip
-    BM2022:
-      RGB: BM_HRL2022O_TIF.json.zip
-    BM2023:
-      RGB: BM_HRL2023O_TIF.json.zip
-    BM2024:
-      RGB: BM_HRL2024O_TIF.json.zip
-    BM2025:
-      RGB: BM_HRL2025O_RGB_TIF.json.zip
-      CIR: BM_HRL2025O_CIR_TIF.json.zip
-    BM2026:
-      RGB: BM_HRL2026O_RGB_TIF.json.zip
-      CIR: BM_HRL2026O_CIR_TIF.json.zip
