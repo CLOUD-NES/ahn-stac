@@ -1,11 +1,11 @@
-# STAC Catalogs for AHN and *Beeldmateriaal* (aerial images)
+# STAC Catalogs for AHN and *Beeldmateriaal Nederland*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732867.svg)](https://doi.org/10.5281/zenodo.24732867)
 
-This repository contains SpatioTemporal Asset Catalog (STAC) collections for the AHN dataset and high-resolution aerial images of the Netherlands (*Beeldmateriaal*), built according the [stac-geoparquet](https://stac-geoparquet.org/) specification.
+SpatioTemporal Asset Catalog (STAC) collections for the [Actueel Hoogtebestand Nederland (AHN)](https://www.ahn.nl/) dataset and high-resolution [aerial images of the Netherlands (*Beeldmateriaal Nederland*)](https://www.beeldmateriaal.nl/), built according the [stac-geoparquet](https://radiantearth.github.io/stac-geoparquet-spec) specification.
 
 > [!NOTE]
-> This is not an official release of the AHN and *Beeldmateriaal* datasets. The material in this repository is offered on a best-effort basis only, without any guarantee of completeness, correctness, or maintenance.
+> This is not an official release of the AHN and *Beeldmateriaal Nederland* datasets. The material in this repository is offered on a best-effort basis only, without any guarantee of completeness, correctness, or maintenance.
 
 ## Static collections
 
@@ -18,7 +18,7 @@ The [`data`](./data) folder contains the static STAC collections. You can explor
   - [AHN5][stac-map-ahn5]
   - [AHN6][stac-map-ahn6]
 
-- Aerial images (year):
+- Beeldmateriaal Nederland (year):
   - [2021][stac-map-bm2021]
   - [2022][stac-map-bm2022]
   - [2023][stac-map-bm2023]
