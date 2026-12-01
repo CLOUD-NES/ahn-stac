@@ -1,5 +1,7 @@
 # STAC Catalogs for AHN and *Beeldmateriaal* (aerial images)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732867.svg)](https://doi.org/10.5281/zenodo.24732867)
+
 This repository contains SpatioTemporal Asset Catalog (STAC) collections for the AHN dataset and high-resolution aerial images of the Netherlands (*Beeldmateriaal*), built according the [stac-geoparquet](https://stac-geoparquet.org/) specification.
 
 > [!NOTE]
